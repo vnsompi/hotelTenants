@@ -92,9 +92,9 @@ WSGI_APPLICATION = 'HotelProject.wsgi.application'
 DATABASES = {
     'default': {
          'ENGINE': 'django_tenants.postgresql_backend',
-        'NAME': '',
+        'NAME': 'hotel_db',
         'USER': 'postgres',
-        'PASSWORD': '@vainqueur',
+        'PASSWORD':'@vainqueur',
         'HOST': 'localhost',
         'PORT': '5000',
     }
